@@ -29,7 +29,7 @@ public class HistoryVehiculo {
     
     
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "vehiculo_id")
-    vehiculo vehiculo; // Relación con la entidad Vehiculo  
+    @JoinColumn(name = "Vehiculo_id")
+    Vehiculo vehiculo; // Relación con la entidad Vehiculo  
 
 }

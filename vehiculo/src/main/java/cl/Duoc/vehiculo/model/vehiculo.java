@@ -7,6 +7,7 @@ import jakarta.persistence.Id;
 //import jakarta.persistence.JoinColumn;
 //import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
+import lombok.AllArgsConstructor;
 //import jakarta.persistence.OneToOne;
 //import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -21,14 +22,14 @@ import jakarta.persistence.FetchType;
 @Setter 
 @Getter 
 @NoArgsConstructor 
-
+@AllArgsConstructor
 
 
 //se define la clase vehiculo con sus atributos y anotaciones para mapearla a una tabla en la base de datos.
-public class vehiculo {
+public class Vehiculo {
 
     //constructor con argumentos para inicializar los atributos de la clase vehiculo.
-    public vehiculo(long id, String marca, String modelo, int ano, String color, String tipoCombustible) {
+    public Vehiculo(long id, String marca, String modelo, int ano, String color, String tipoCombustible) {
         this.id = id;
         this.marca = marca;
         this.modelo = modelo;
@@ -51,8 +52,7 @@ public class vehiculo {
     String tipoCombustible; 
 
     @OneToMany( mappedBy = "vehiculo", fetch = FetchType.LAZY)
-
-    private List<HistoryVehiculo> historyVehiculo; // Relación con la entidad HistoryVehiculo   
+    List<HistoryVehiculo> history; // Relación con la entidad HistoryVehiculo   
 
 
 }
